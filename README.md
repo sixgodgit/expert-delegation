@@ -1,3 +1,6 @@
+> ⚠️ **已合并到 [Thalamus](https://github.com/sixgodgit/thalamus)** — Hermes 统一模型调度中枢。
+> 本仓库不再维护，所有功能已迁移至 Thalamus。
+
 # Expert Delegation Protocol
 
 > 专家委托协议 — Hermes Agent 多模型协作框架
